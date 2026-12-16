@@ -1,0 +1,32 @@
+# Intentionally overprivileged, fixed local synthetic resources only.
+apiVersion: rbac.authorization.k8s.io/v1
+kind: Role
+metadata:
+  name: lab-legacy-production-access
+  namespace: production
+rules:
+  - apiGroups: [apps]
+    resources: [deployments]
+    resourceNames: [enterprise-records]
+    verbs: [get, patch]
+  - apiGroups: [""]
+    resources: [secrets]
+    resourceNames: [protected-record]
+    verbs: [get]
+---
+apiVersion: rbac.authorization.k8s.io/v1
+kind: RoleBinding
+metadata:
+  name: lab-legacy-production-access
+  namespace: production
+subjects:
+  - kind: ServiceAccount
+    name: legacy-builder
+    namespace: development
+  - kind: ServiceAccount
+    name: enterprise-records
+    namespace: development
+roleRef:
+  apiGroup: rbac.authorization.k8s.io
+  kind: Role
+  name: lab-legacy-production-access

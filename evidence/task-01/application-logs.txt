@@ -1,0 +1,23 @@
+python3 scripts/lab.py logs
+--- development ---
+{"timestamp": "2026-12-16T08:27:30.054807+00:00", "event": "http_request", "environment": "development", "method": "GET", "path": "/health", "status": 200, "duration_ms": 1.82}
+{"timestamp": "2026-12-16T08:27:34.652639+00:00", "event": "http_request", "environment": "development", "method": "GET", "path": "/health", "status": 200, "duration_ms": 0.72}
+{"timestamp": "2026-12-16T08:27:35.039619+00:00", "event": "http_request", "environment": "development", "method": "GET", "path": "/health", "status": 200, "duration_ms": 1.25}
+{"timestamp": "2026-12-16T08:27:40.039919+00:00", "event": "http_request", "environment": "development", "method": "GET", "path": "/health", "status": 200, "duration_ms": 1.37}
+{"timestamp": "2026-12-16T08:27:44.654727+00:00", "event": "http_request", "environment": "development", "method": "GET", "path": "/health", "status": 200, "duration_ms": 1.76}
+{"timestamp": "2026-12-16T08:27:45.038026+00:00", "event": "http_request", "environment": "development", "method": "GET", "path": "/health", "status": 200, "duration_ms": 0.48}
+{"timestamp": "2026-12-16T08:27:50.038257+00:00", "event": "http_request", "environment": "development", "method": "GET", "path": "/health", "status": 200, "duration_ms": 0.69}
+{"timestamp": "2026-12-16T08:27:53.446962+00:00", "event": "http_request", "environment": "development", "method": "GET", "path": "/health", "status": 200, "duration_ms": 0.63}
+{"timestamp": "2026-12-16T08:27:53.449297+00:00", "event": "http_request", "environment": "development", "method": "GET", "path": "/version", "status": 200, "duration_ms": 0.68}
+{"timestamp": "2026-12-16T08:27:53.451656+00:00", "event": "http_request", "environment": "development", "method": "GET", "path": "/records", "status": 200, "duration_ms": 0.82}
+{"timestamp": "2026-12-16T08:27:54.652885+00:00", "event": "http_request", "environment": "development", "method": "GET", "path": "/health", "status": 200, "duration_ms": 0.57}
+{"timestamp": "2026-12-16T08:27:55.037864+00:00", "event": "http_request", "environment": "development", "method": "GET", "path": "/health", "status": 200, "duration_ms": 0.48}
+--- production ---
+{"timestamp": "2026-12-16T08:27:40.190953+00:00", "event": "http_request", "environment": "production", "method": "GET", "path": "/health", "status": 200, "duration_ms": 1.74}
+{"timestamp": "2026-12-16T08:27:45.166459+00:00", "event": "http_request", "environment": "production", "method": "GET", "path": "/health", "status": 200, "duration_ms": 0.63}
+{"timestamp": "2026-12-16T08:27:50.169024+00:00", "event": "http_request", "environment": "production", "method": "GET", "path": "/health", "status": 200, "duration_ms": 1.53}
+{"timestamp": "2026-12-16T08:27:51.362733+00:00", "event": "http_request", "environment": "production", "method": "GET", "path": "/health", "status": 200, "duration_ms": 1.13}
+{"timestamp": "2026-12-16T08:27:54.403268+00:00", "event": "http_request", "environment": "production", "method": "GET", "path": "/health", "status": 200, "duration_ms": 0.61}
+{"timestamp": "2026-12-16T08:27:54.405627+00:00", "event": "http_request", "environment": "production", "method": "GET", "path": "/version", "status": 200, "duration_ms": 0.74}
+{"timestamp": "2026-12-16T08:27:54.407695+00:00", "event": "http_request", "environment": "production", "method": "GET", "path": "/records", "status": 200, "duration_ms": 0.66}
+{"timestamp": "2026-12-16T08:27:55.166271+00:00", "event": "http_request", "environment": "production", "method": "GET", "path": "/health", "status": 200, "duration_ms": 0.56}

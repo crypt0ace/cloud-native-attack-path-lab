@@ -1,0 +1,16 @@
+NAME                                  STATUS     ROLES           AGE     VERSION
+node/cloud-native-lab-control-plane   NotReady   control-plane   5m22s   v1.35.0
+node/cloud-native-lab-worker          NotReady   <none>          45s     v1.35.0
+
+NAMESPACE            NAME                                                         READY   STATUS              RESTARTS        AGE
+kube-system          pod/coredns-7d764666f9-hhjt5                                 0/1     Pending             0               61s
+kube-system          pod/coredns-7d764666f9-pjp5q                                 0/1     Pending             0               62s
+kube-system          pod/etcd-cloud-native-lab-control-plane                      1/1     Running             0               4m53s
+kube-system          pod/kindnet-jlct8                                            0/1     ContainerCreating   0               44s
+kube-system          pod/kindnet-scnhr                                            1/1     Running             0               62s
+kube-system          pod/kube-apiserver-cloud-native-lab-control-plane            1/1     Running             0               4m53s
+kube-system          pod/kube-controller-manager-cloud-native-lab-control-plane   1/1     Running             2 (2m51s ago)   4m51s
+kube-system          pod/kube-proxy-rtf9l                                         0/1     ContainerCreating   0               44s
+kube-system          pod/kube-proxy-z4zkm                                         1/1     Running             0               62s
+kube-system          pod/kube-scheduler-cloud-native-lab-control-plane            1/1     Running             0               4m50s
+local-path-storage   pod/local-path-provisioner-67b8995b4b-8rs9b                  0/1     Pending             0               61s

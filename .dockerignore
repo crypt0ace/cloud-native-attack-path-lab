@@ -1,0 +1,11 @@
+*
+!app/
+!app/**
+!tests/
+!tests/**
+!requirements*.txt
+!Dockerfile
+!scripts/
+!scripts/lab.py
+**/__pycache__/
+**/*.pyc

@@ -1,0 +1,19 @@
+apiVersion: audit.k8s.io/v1
+kind: Policy
+omitStages:
+  - RequestReceived
+rules:
+  # Metadata at every level: record identities, authorization annotations,
+  # namespace, object reference, verb and response status, never request bodies.
+  # This also prevents copied credentials in Pods or ConfigMaps being captured.
+  - level: Metadata
+    resources:
+      - group: ""
+        resources: [secrets, serviceaccounts/token]
+  - level: Metadata
+    resources:
+      - group: "rbac.authorization.k8s.io"
+        resources: [roles, rolebindings, clusterroles, clusterrolebindings]
+  - level: Metadata
+    namespaces: [development, production]
+  - level: Metadata

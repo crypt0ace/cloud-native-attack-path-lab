@@ -1,0 +1,89 @@
+python3 scripts/lab.py doctor
+Repository: /lab/projects/cloud-native-attack-path-lab; writable: True
+CPU threads: 8; /lab free: 838 GiB
+['MemTotal:       19497684 kB', 'MemFree:         5989592 kB', 'MemAvailable:   13914040 kB']
+Client: Docker Engine - Community
+ Version:           29.10.0
+ API version:       1.57
+ Go version:        go1.27.4
+ Git commit:        fdd4b8e
+ Built:             Mon Nov 16 11:01:05 2026
+ OS/Arch:           linux/amd64
+ Context:           default
+
+Server: Docker Engine - Community
+ Engine:
+  Version:          29.10.0
+  API version:      1.57 (minimum version 1.40)
+  Go version:       go1.27.4
+  Git commit:       06db173
+  Built:            Mon Nov 16 11:01:32 2026
+  OS/Arch:          linux/amd64
+  Experimental:     false
+ containerd:
+  Version:          v2.4.2
+  GitCommit:        b7a25261e029d68978bbf290df0a62fc819b3c51
+ runc:
+  Version:          1.5.3
+  GitCommit:        v1.5.3-0-g46365c62
+ docker-init:
+  Version:          0.19.0
+  GitCommit:        de40ad0
+Docker Compose version v5.8.0
+kind v0.31.0 go1.25.5 linux/amd64
+Client Version: v1.35.0
+Kustomize Version: v5.7.1
+git version 2.53.0
+Python 3.14.4
+cloud-native-lab-worker	Up 10 minutes	127.0.0.1:18080->30080/tcp, 127.0.0.1:18081->30081/tcp
+cloud-native-lab-control-plane	Up 10 minutes	127.0.0.1:16443->6443/tcp
+cloud-native-lab-registry	Up 17 minutes	127.0.0.1:15000->5000/tcp
+mcp-service-desk-lab-service-desk-1	Up 23 hours (healthy)	127.0.0.1:8080->8080/tcp
+mcp-service-desk-lab-mcp-tickets-1	Up 23 hours (healthy)	
+mcp-service-desk-lab-mcp-knowledge-1	Up 23 hours (healthy)	
+mcp-service-desk-lab-mcp-operations-1	Up 23 hours (healthy)	
+compassionate_sanderson	Exited (0) 36 hours ago	
+dvmcp	Up 25 hours (healthy)	192.168.100.188:8081->8081/tcp, 192.168.100.188:9001-9015->9001-9015/tcp
+dvaa-ip-1	Exited (0) 6 days ago	
+dvaa-ip	Exited (0) 8 days ago	
+dvaa-lan	Exited (0) 9 days ago	
+intelligent_cori	Exited (0) 10 days ago	
+goofy_davinci	Exited (0) 10 days ago	
+busy_wescoff	Exited (0) 10 days ago	
+heuristic_lumiere	Exited (0) 10 days ago	
+quizzical_lederberg	Exited (0) 10 days ago	
+dvms	Exited (0) 3 weeks ago	
+dvaa	Exited (0) 3 weeks ago	
+State  Recv-Q Send-Q   Local Address:Port  Peer Address:Port
+LISTEN 0      4096     127.0.0.53%lo:53         0.0.0.0:*   
+LISTEN 0      32       192.168.122.1:53         0.0.0.0:*   
+LISTEN 0      4096   192.168.100.188:9007       0.0.0.0:*   
+LISTEN 0      4096   192.168.100.188:9006       0.0.0.0:*   
+LISTEN 0      4096   192.168.100.188:9005       0.0.0.0:*   
+LISTEN 0      4096   192.168.100.188:9004       0.0.0.0:*   
+LISTEN 0      4096   192.168.100.188:9003       0.0.0.0:*   
+LISTEN 0      4096   192.168.100.188:9002       0.0.0.0:*   
+LISTEN 0      4096   192.168.100.188:9001       0.0.0.0:*   
+LISTEN 0      4096   192.168.100.188:9015       0.0.0.0:*   
+LISTEN 0      4096   192.168.100.188:9014       0.0.0.0:*   
+LISTEN 0      4096   192.168.100.188:9013       0.0.0.0:*   
+LISTEN 0      4096   192.168.100.188:9012       0.0.0.0:*   
+LISTEN 0      4096   192.168.100.188:9011       0.0.0.0:*   
+LISTEN 0      4096   192.168.100.188:9010       0.0.0.0:*   
+LISTEN 0      4096   192.168.100.188:9009       0.0.0.0:*   
+LISTEN 0      4096   192.168.100.188:9008       0.0.0.0:*   
+LISTEN 0      4096         127.0.0.1:8080       0.0.0.0:*   
+LISTEN 0      4096         127.0.0.1:631        0.0.0.0:*   
+LISTEN 0      4096        127.0.0.54:53         0.0.0.0:*   
+LISTEN 0      4096         127.0.0.1:16443      0.0.0.0:*   
+LISTEN 0      4096         127.0.0.1:18081      0.0.0.0:*   
+LISTEN 0      4096         127.0.0.1:18080      0.0.0.0:*   
+LISTEN 0      4096         127.0.0.1:46549      0.0.0.0:*   
+LISTEN 0      4096         127.0.0.1:15000      0.0.0.0:*   
+LISTEN 0      4096   192.168.100.188:8081       0.0.0.0:*   
+LISTEN 0      4096           0.0.0.0:22         0.0.0.0:*   
+LISTEN 0      4096             [::1]:631           [::]:*   
+LISTEN 0      4096                 *:11434            *:*   
+LISTEN 0      4096                 *:5201             *:*   
+LISTEN 0      4096              [::]:22            [::]:*   
+Doctor: PASS

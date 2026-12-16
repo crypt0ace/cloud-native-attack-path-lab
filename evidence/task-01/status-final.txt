@@ -1,0 +1,55 @@
+python3 scripts/lab.py status
+NAME                             STATUS   ROLES           AGE     VERSION   INTERNAL-IP   EXTERNAL-IP   OS-IMAGE                         KERNEL-VERSION     CONTAINER-RUNTIME
+cloud-native-lab-control-plane   Ready    control-plane   9m15s   v1.35.0   172.21.0.4    <none>        Debian GNU/Linux 12 (bookworm)   7.0.0-44-generic   containerd://2.2.0
+cloud-native-lab-worker          Ready    <none>          5m12s   v1.35.0   172.21.0.3    <none>        Debian GNU/Linux 12 (bookworm)   7.0.0-44-generic   containerd://2.2.0
+NAME                                 READY   UP-TO-DATE   AVAILABLE   AGE
+deployment.apps/enterprise-records   1/1     1            1           3m21s
+
+NAME                                      READY   STATUS    RESTARTS   AGE
+pod/enterprise-records-746897f5c4-gmh24   1/1     Running   0          3m16s
+
+NAME                         TYPE       CLUSTER-IP      EXTERNAL-IP   PORT(S)          AGE
+service/enterprise-records   NodePort   10.96.159.124   <none>        8000:30080/TCP   3m27s
+
+NAME                                AGE
+serviceaccount/default              3m35s
+serviceaccount/enterprise-records   3m33s
+
+NAME                                                      CREATED AT
+role.rbac.authorization.k8s.io/enterprise-config-reader   2026-12-16T08:40:09Z
+
+NAME                                                             ROLE                            AGE
+rolebinding.rbac.authorization.k8s.io/enterprise-config-reader   Role/enterprise-config-reader   3m31s
+
+NAME                          DATA   AGE
+configmap/enterprise-config   2      3m28s
+configmap/kube-root-ca.crt    1      3m35s
+
+NAME                                   TYPE     DATA   AGE
+secret/synthetic-integration-fixture   Opaque   1      3m28s
+NAME                                 READY   UP-TO-DATE   AVAILABLE   AGE
+deployment.apps/enterprise-records   1/1     1            1           52s
+
+NAME                                      READY   STATUS    RESTARTS   AGE
+pod/enterprise-records-746897f5c4-g88vj   1/1     Running   0          49s
+
+NAME                         TYPE       CLUSTER-IP      EXTERNAL-IP   PORT(S)          AGE
+service/enterprise-records   NodePort   10.96.102.156   <none>        8000:30081/TCP   57s
+
+NAME                                AGE
+serviceaccount/default              66s
+serviceaccount/enterprise-records   63s
+
+NAME                                                      CREATED AT
+role.rbac.authorization.k8s.io/enterprise-config-reader   2026-12-16T08:42:40Z
+
+NAME                                                             ROLE                            AGE
+rolebinding.rbac.authorization.k8s.io/enterprise-config-reader   Role/enterprise-config-reader   61s
+
+NAME                          DATA   AGE
+configmap/enterprise-config   2      60s
+configmap/kube-root-ca.crt    1      66s
+
+NAME                                   TYPE     DATA   AGE
+secret/synthetic-integration-fixture   Opaque   1      59s
+cloud-native-lab-registry	127.0.0.1:15000->5000/tcp

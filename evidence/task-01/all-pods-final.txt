@@ -1,0 +1,14 @@
+NAMESPACE            NAME                                                     READY   STATUS    RESTARTS        AGE
+development          enterprise-records-746897f5c4-gmh24                      1/1     Running   0               4m6s
+kube-system          coredns-7d764666f9-tjzvs                                 1/1     Running   0               6m15s
+kube-system          coredns-7d764666f9-zfngq                                 1/1     Running   0               6m14s
+kube-system          etcd-cloud-native-lab-control-plane                      1/1     Running   0               9m46s
+kube-system          kindnet-n4dnr                                            1/1     Running   0               6m17s
+kube-system          kindnet-wxjfn                                            1/1     Running   0               6m2s
+kube-system          kube-apiserver-cloud-native-lab-control-plane            1/1     Running   0               9m45s
+kube-system          kube-controller-manager-cloud-native-lab-control-plane   1/1     Running   2 (8m20s ago)   9m44s
+kube-system          kube-proxy-v69ww                                         1/1     Running   0               6m17s
+kube-system          kube-proxy-wngth                                         1/1     Running   0               6m2s
+kube-system          kube-scheduler-cloud-native-lab-control-plane            1/1     Running   0               9m43s
+local-path-storage   local-path-provisioner-67b8995b4b-fctl6                  1/1     Running   0               6m14s
+production           enterprise-records-746897f5c4-g88vj                      1/1     Running   0               98s

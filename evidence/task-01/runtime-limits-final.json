@@ -1,0 +1,12 @@
+{
+  "development": {
+    "uid": 10001,
+    "memory_max": "134217728",
+    "cpu_max": "25000 100000"
+  },
+  "production": {
+    "uid": 10001,
+    "memory_max": "134217728",
+    "cpu_max": "25000 100000"
+  }
+}

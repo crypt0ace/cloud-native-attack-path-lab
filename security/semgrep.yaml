@@ -1,0 +1,9 @@
+rules:
+  - id: lab-python-shell-execution
+    languages: [python]
+    message: Shell execution is prohibited in the enterprise application.
+    severity: ERROR
+    pattern-either:
+      - pattern: subprocess.run(..., shell=True, ...)
+      - pattern: subprocess.Popen(..., shell=True, ...)
+      - pattern: os.system(...)

@@ -1,0 +1,2 @@
+PASS: 3 unrelated Docker volumes retained.
+PASS: 16 unrelated containers retain IDs, images, states, ports and networks; 6 existing Docker networks retained.

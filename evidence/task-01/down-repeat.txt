@@ -1,0 +1,2 @@
+python3 scripts/lab.py down
+Lab removed; audit evidence, registry data, tools and images retained.

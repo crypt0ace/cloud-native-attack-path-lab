@@ -1,0 +1,1 @@
+PASS: owned nodes, registry container and network removed; kubeconfig removed; audit evidence retained.

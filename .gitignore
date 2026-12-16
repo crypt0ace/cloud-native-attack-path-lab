@@ -1,0 +1,11 @@
+.tools/
+.state/
+__pycache__/
+.pytest_cache/
+*.pyc
+evidence/audit/
+evidence/registry/
+evidence/task-01/*release.json
+evidence/task-01/docker-info.json
+evidence/task-02/raw/
+evidence/task-02/scanners/

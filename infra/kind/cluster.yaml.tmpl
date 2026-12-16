@@ -1,0 +1,56 @@
+kind: Cluster
+apiVersion: kind.x-k8s.io/v1alpha4
+networking:
+  apiServerAddress: "127.0.0.1"
+  apiServerPort: 16443
+# Secondary-drive image extraction can exceed kubelet's two-minute default.
+kubeadmConfigPatches:
+  - |
+    apiVersion: kubelet.config.k8s.io/v1beta1
+    kind: KubeletConfiguration
+    runtimeRequestTimeout: 10m
+nodes:
+  - role: control-plane
+    labels:
+      lab.cloud-native/owner: cloud-native-attack-path-lab
+    extraMounts:
+      - hostPath: "${ROOT}/infra/kind/audit-policy.yaml"
+        containerPath: /etc/kubernetes/audit-policy.yaml
+        readOnly: true
+      - hostPath: "${ROOT}/evidence/audit"
+        containerPath: /var/log/kubernetes/audit
+    kubeadmConfigPatches:
+      - |
+        apiVersion: kubeadm.k8s.io/v1beta3
+        kind: ClusterConfiguration
+        apiServer:
+          timeoutForControlPlane: 10m
+          extraArgs:
+            audit-policy-file: /etc/kubernetes/audit-policy.yaml
+            audit-log-path: /var/log/kubernetes/audit/audit.log
+            audit-log-maxage: "7"
+            audit-log-maxbackup: "5"
+            audit-log-maxsize: "20"
+          extraVolumes:
+            - name: audit-policy
+              hostPath: /etc/kubernetes/audit-policy.yaml
+              mountPath: /etc/kubernetes/audit-policy.yaml
+              readOnly: true
+              pathType: File
+            - name: audit-log
+              hostPath: /var/log/kubernetes/audit
+              mountPath: /var/log/kubernetes/audit
+              readOnly: false
+              pathType: DirectoryOrCreate
+  - role: worker
+    labels:
+      lab.cloud-native/owner: cloud-native-attack-path-lab
+    extraPortMappings:
+      - containerPort: 30080
+        hostPort: 18080
+        listenAddress: "127.0.0.1"
+        protocol: TCP
+      - containerPort: 30081
+        hostPort: 18081
+        listenAddress: "127.0.0.1"
+        protocol: TCP

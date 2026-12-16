@@ -1,0 +1,17 @@
+apiVersion: v1
+kind: ConfigMap
+metadata:
+  name: enterprise-config
+data:
+  APP_ENV: local
+  ORGANIZATION: Northstar Example Industries
+---
+apiVersion: v1
+kind: Secret
+metadata:
+  name: synthetic-integration-fixture
+  annotations:
+    lab.cloud-native/warning: "Fictional fixture only; never accepted by an external service."
+type: Opaque
+stringData:
+  example-token: FAKE-LAB-ONLY-NOT-A-CREDENTIAL

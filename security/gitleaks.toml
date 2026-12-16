@@ -1,0 +1,8 @@
+title = "Local lab secret policy"
+[extend]
+useDefault = true
+[[rules]]
+id = "synthetic-lab-secret"
+description = "Deterministic non-credential fixture for security gate validation"
+regex = '''LAB_SYNTHETIC_TOKEN_[A-Za-z0-9]{20,}'''
+keywords = ["LAB_SYNTHETIC_TOKEN_"]

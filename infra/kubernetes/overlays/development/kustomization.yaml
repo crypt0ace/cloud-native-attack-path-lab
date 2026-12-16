@@ -1,0 +1,21 @@
+apiVersion: kustomize.config.k8s.io/v1beta1
+kind: Kustomization
+namespace: development
+resources:
+  - ../../base
+  - namespace.yaml
+patches:
+  - target:
+      kind: ConfigMap
+      name: enterprise-config
+    patch: |-
+      - op: replace
+        path: /data/APP_ENV
+        value: development
+  - target:
+      kind: Service
+      name: enterprise-records
+    patch: |-
+      - op: replace
+        path: /spec/ports/0/nodePort
+        value: 30080

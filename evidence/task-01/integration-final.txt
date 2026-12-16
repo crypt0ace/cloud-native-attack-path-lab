@@ -1,0 +1,9 @@
+python3 scripts/lab.py integration
+PASS: both nodes Ready
+PASS: development HTTP, digest pull, readiness, non-root/read-only runtime, no token and RBAC isolation
+PASS: production HTTP, digest pull, readiness, non-root/read-only runtime, no token and RBAC isolation
+PASS: local registry tag available; pods pulled the pushed digest
+configmap/audit-check-1797410616711854377 created
+configmap "audit-check-1797410616711854377" deleted from development namespace
+secret/synthetic-integration-fixture
+PASS: live audit create/delete audit-check-1797410616711854377; secret metadata and denied request verified

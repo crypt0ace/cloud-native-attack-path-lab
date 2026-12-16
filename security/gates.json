@@ -1,0 +1,7 @@
+{
+  "semgrep": "ERROR findings fail",
+  "gitleaks": "Any finding fails; report values are redacted",
+  "trivy": "Fixable CRITICAL vulnerabilities fail; unfixed and lower severities remain visible in reports",
+  "scanner_errors": "Fail closed; missing DB or report never counts as clean",
+  "scope": "Locally maintained Semgrep rules, Gitleaks default rules plus synthetic canary, Trivy vulnerability DB"
+}

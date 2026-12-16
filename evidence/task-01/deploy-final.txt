@@ -1,0 +1,25 @@
+python3 scripts/lab.py deploy
+namespace/development created
+serviceaccount/enterprise-records created
+role.rbac.authorization.k8s.io/enterprise-config-reader created
+rolebinding.rbac.authorization.k8s.io/enterprise-config-reader created
+configmap/enterprise-config created
+secret/synthetic-integration-fixture created
+service/enterprise-records created
+deployment.apps/enterprise-records created
+Waiting for deployment spec update to be observed...
+Waiting for deployment "enterprise-records" rollout to finish: 0 out of 1 new replicas have been updated...
+Waiting for deployment "enterprise-records" rollout to finish: 0 of 1 updated replicas are available...
+deployment "enterprise-records" successfully rolled out
+namespace/production created
+serviceaccount/enterprise-records created
+role.rbac.authorization.k8s.io/enterprise-config-reader created
+rolebinding.rbac.authorization.k8s.io/enterprise-config-reader created
+configmap/enterprise-config created
+secret/synthetic-integration-fixture created
+service/enterprise-records created
+deployment.apps/enterprise-records created
+Waiting for deployment spec update to be observed...
+Waiting for deployment "enterprise-records" rollout to finish: 0 out of 1 new replicas have been updated...
+Waiting for deployment "enterprise-records" rollout to finish: 0 of 1 updated replicas are available...
+deployment "enterprise-records" successfully rolled out

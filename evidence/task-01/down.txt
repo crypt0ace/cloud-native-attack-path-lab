@@ -1,0 +1,7 @@
+python3 scripts/lab.py down
+Verified destructive target: kind-cloud-native-lab, /lab/projects/cloud-native-attack-path-lab/.state/kubeconfig
+Deleting cluster "cloud-native-lab" ...
+Deleted nodes: ["cloud-native-lab-worker" "cloud-native-lab-control-plane"]
+cloud-native-lab-registry
+cloud-native-lab
+Lab removed; audit evidence, registry data, tools and images retained.

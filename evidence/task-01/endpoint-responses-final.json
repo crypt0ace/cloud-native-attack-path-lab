@@ -1,0 +1,60 @@
+{
+  "development": {
+    "health": {
+      "status": "ok",
+      "environment": "development"
+    },
+    "version": {
+      "service": "enterprise-records",
+      "version": "0.1.0",
+      "environment": "development"
+    },
+    "records": {
+      "organization": "Northstar Example Industries",
+      "environment": "development",
+      "records": [
+        {
+          "id": "DEMO-001",
+          "department": "Research",
+          "project": "Aurora Example",
+          "status": "active"
+        },
+        {
+          "id": "DEMO-002",
+          "department": "Operations",
+          "project": "Orion Example",
+          "status": "planned"
+        }
+      ]
+    }
+  },
+  "production": {
+    "health": {
+      "status": "ok",
+      "environment": "production"
+    },
+    "version": {
+      "service": "enterprise-records",
+      "version": "0.1.0",
+      "environment": "production"
+    },
+    "records": {
+      "organization": "Northstar Example Industries",
+      "environment": "production",
+      "records": [
+        {
+          "id": "DEMO-001",
+          "department": "Research",
+          "project": "Aurora Example",
+          "status": "active"
+        },
+        {
+          "id": "DEMO-002",
+          "department": "Operations",
+          "project": "Orion Example",
+          "status": "planned"
+        }
+      ]
+    }
+  }
+}

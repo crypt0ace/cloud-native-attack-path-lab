@@ -1,0 +1,41 @@
+{
+  "cloud-native-lab-control-plane": {
+    "id": "26936f906f447a72e17824c4e7f403511ebfa8e7bd5224a96e0a4c64d5817838",
+    "ports": {
+      "6443/tcp": [
+        {
+          "HostIp": "127.0.0.1",
+          "HostPort": "16443"
+        }
+      ]
+    }
+  },
+  "cloud-native-lab-worker": {
+    "id": "68f90d8b7f0f5c2d6ef63194887854cd3f05f47d9d0230a884859d8747eeb9d5",
+    "ports": {
+      "30080/tcp": [
+        {
+          "HostIp": "127.0.0.1",
+          "HostPort": "18080"
+        }
+      ],
+      "30081/tcp": [
+        {
+          "HostIp": "127.0.0.1",
+          "HostPort": "18081"
+        }
+      ]
+    }
+  },
+  "cloud-native-lab-registry": {
+    "id": "c68e4725f38b0215b10130e5783c356829db9bc407cb93370bec3676be70841f",
+    "ports": {
+      "5000/tcp": [
+        {
+          "HostIp": "127.0.0.1",
+          "HostPort": "15000"
+        }
+      ]
+    }
+  }
+}

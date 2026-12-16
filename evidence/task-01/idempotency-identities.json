@@ -1,0 +1,11 @@
+{
+  "nodes": [
+    "6f3ca45d83e34818ef52836e14097526b10e7ba20675f1eb80336d87f2d2c77d",
+    "e3b227a0e29c2da4e617c49b7ca584293380e5dfdcc1d58b0a8f2705da019688"
+  ],
+  "registry": "d35fa120a7978a15ae3bbf1d84be35ec144ba03bc7287998ceeabfc74ca45514",
+  "pods": {
+    "development": "466e0a58-fff1-493e-ba0e-b8fc8a0ee8fc",
+    "production": "6cbb928d-16aa-464e-b063-8aee3b6ede7e"
+  }
+}

@@ -1,0 +1,9 @@
+debug = false
+[registry."cloud-native-lab-registry:5000"]
+  http = true
+  insecure = true
+[worker.oci]
+  max-parallelism = 2
+  gc = true
+  reservedSpace = "256MB"
+  maxUsedSpace = "3GB"

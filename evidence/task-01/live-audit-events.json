@@ -1,0 +1,852 @@
+[
+  {
+    "kind": "Event",
+    "apiVersion": "audit.k8s.io/v1",
+    "level": "Metadata",
+    "auditID": "08bea9b6-b8f0-4d56-8928-c774eaa35afb",
+    "stage": "ResponseComplete",
+    "requestURI": "/api/v1/namespaces/development/configmaps?fieldManager=kubectl-create&fieldValidation=Strict",
+    "verb": "create",
+    "user": {
+      "username": "kubernetes-admin",
+      "groups": [
+        "kubeadm:cluster-admins",
+        "system:authenticated"
+      ],
+      "extra": {
+        "authentication.kubernetes.io/credential-id": [
+          "X509SHA256=695a701a7b1d22d0cd91b2d35778f0adeb8be2bb5ad44d3d39a01c5cf2a63f85"
+        ]
+      }
+    },
+    "sourceIPs": [
+      "172.21.0.1"
+    ],
+    "userAgent": "kubectl/v1.35.0 (linux/amd64) kubernetes/6645204",
+    "objectRef": {
+      "resource": "configmaps",
+      "namespace": "development",
+      "name": "audit-check-1797410616711854377",
+      "apiVersion": "v1"
+    },
+    "responseStatus": {
+      "metadata": {},
+      "code": 201
+    },
+    "requestReceivedTimestamp": "2026-12-16T08:43:36.848837Z",
+    "stageTimestamp": "2026-12-16T08:43:37.294360Z",
+    "annotations": {
+      "authorization.k8s.io/decision": "allow",
+      "authorization.k8s.io/reason": "RBAC: allowed by ClusterRoleBinding \"kubeadm:cluster-admins\" of ClusterRole \"cluster-admin\" to Group \"kubeadm:cluster-admins\""
+    }
+  },
+  {
+    "kind": "Event",
+    "apiVersion": "audit.k8s.io/v1",
+    "level": "Metadata",
+    "auditID": "cf58a3ff-572e-4183-ad2b-5c8308072cc9",
+    "stage": "ResponseComplete",
+    "requestURI": "/api/v1/namespaces/development/configmaps/audit-check-1797410616711854377",
+    "verb": "delete",
+    "user": {
+      "username": "kubernetes-admin",
+      "groups": [
+        "kubeadm:cluster-admins",
+        "system:authenticated"
+      ],
+      "extra": {
+        "authentication.kubernetes.io/credential-id": [
+          "X509SHA256=695a701a7b1d22d0cd91b2d35778f0adeb8be2bb5ad44d3d39a01c5cf2a63f85"
+        ]
+      }
+    },
+    "sourceIPs": [
+      "172.21.0.1"
+    ],
+    "userAgent": "kubectl/v1.35.0 (linux/amd64) kubernetes/6645204",
+    "objectRef": {
+      "resource": "configmaps",
+      "namespace": "development",
+      "name": "audit-check-1797410616711854377",
+      "apiVersion": "v1"
+    },
+    "responseStatus": {
+      "metadata": {},
+      "status": "Success",
+      "details": {
+        "name": "audit-check-1797410616711854377",
+        "kind": "configmaps",
+        "uid": "b4ce3567-4f25-4ae4-9666-2517f1b5bf0f"
+      },
+      "code": 200
+    },
+    "requestReceivedTimestamp": "2026-12-16T08:43:37.449688Z",
+    "stageTimestamp": "2026-12-16T08:43:38.461745Z",
+    "annotations": {
+      "authorization.k8s.io/decision": "allow",
+      "authorization.k8s.io/reason": "RBAC: allowed by ClusterRoleBinding \"kubeadm:cluster-admins\" of ClusterRole \"cluster-admin\" to Group \"kubeadm:cluster-admins\""
+    }
+  },
+  {
+    "kind": "Event",
+    "apiVersion": "audit.k8s.io/v1",
+    "level": "Metadata",
+    "auditID": "62190a65-e5b9-41aa-9ea4-70706ab95a2f",
+    "stage": "ResponseComplete",
+    "requestURI": "/api/v1/namespaces/development/configmaps/audit-check-1797410616711854377",
+    "verb": "get",
+    "user": {
+      "username": "kubernetes-admin",
+      "groups": [
+        "kubeadm:cluster-admins",
+        "system:authenticated"
+      ],
+      "extra": {
+        "authentication.kubernetes.io/credential-id": [
+          "X509SHA256=695a701a7b1d22d0cd91b2d35778f0adeb8be2bb5ad44d3d39a01c5cf2a63f85"
+        ]
+      }
+    },
+    "sourceIPs": [
+      "172.21.0.1"
+    ],
+    "userAgent": "kubectl/v1.35.0 (linux/amd64) kubernetes/6645204",
+    "objectRef": {
+      "resource": "configmaps",
+      "namespace": "development",
+      "name": "audit-check-1797410616711854377",
+      "apiVersion": "v1"
+    },
+    "responseStatus": {
+      "metadata": {},
+      "status": "Failure",
+      "message": "configmaps \"audit-check-1797410616711854377\" not found",
+      "reason": "NotFound",
+      "details": {
+        "name": "audit-check-1797410616711854377",
+        "kind": "configmaps"
+      },
+      "code": 404
+    },
+    "requestReceivedTimestamp": "2026-12-16T08:43:38.464182Z",
+    "stageTimestamp": "2026-12-16T08:43:39.106214Z",
+    "annotations": {
+      "authorization.k8s.io/decision": "allow",
+      "authorization.k8s.io/reason": "RBAC: allowed by ClusterRoleBinding \"kubeadm:cluster-admins\" of ClusterRole \"cluster-admin\" to Group \"kubeadm:cluster-admins\""
+    }
+  },
+  {
+    "kind": "Event",
+    "apiVersion": "audit.k8s.io/v1",
+    "level": "Metadata",
+    "auditID": "17da629f-6271-4667-a0ac-fb761901adf4",
+    "stage": "ResponseComplete",
+    "requestURI": "/api/v1/namespaces/development/secrets/synthetic-integration-fixture",
+    "verb": "get",
+    "user": {
+      "username": "kubernetes-admin",
+      "groups": [
+        "kubeadm:cluster-admins",
+        "system:authenticated"
+      ],
+      "extra": {
+        "authentication.kubernetes.io/credential-id": [
+          "X509SHA256=15bafa56650497ca28ca78879d29e0e63b695d92f2637cf299ab080d430bd930"
+        ]
+      }
+    },
+    "sourceIPs": [
+      "172.21.0.1"
+    ],
+    "userAgent": "kubectl/v1.35.0 (linux/amd64) kubernetes/6645204",
+    "objectRef": {
+      "resource": "secrets",
+      "namespace": "development",
+      "name": "synthetic-integration-fixture",
+      "apiVersion": "v1"
+    },
+    "responseStatus": {
+      "metadata": {},
+      "status": "Failure",
+      "message": "secrets \"synthetic-integration-fixture\" not found",
+      "reason": "NotFound",
+      "details": {
+        "name": "synthetic-integration-fixture",
+        "kind": "secrets"
+      },
+      "code": 404
+    },
+    "requestReceivedTimestamp": "2026-12-16T08:25:10.183745Z",
+    "stageTimestamp": "2026-12-16T08:25:10.198148Z",
+    "annotations": {
+      "authorization.k8s.io/decision": "allow",
+      "authorization.k8s.io/reason": "RBAC: allowed by ClusterRoleBinding \"kubeadm:cluster-admins\" of ClusterRole \"cluster-admin\" to Group \"kubeadm:cluster-admins\""
+    }
+  },
+  {
+    "kind": "Event",
+    "apiVersion": "audit.k8s.io/v1",
+    "level": "Metadata",
+    "auditID": "3ae45811-fadd-49f7-bbb7-fe65b5f54f3c",
+    "stage": "ResponseComplete",
+    "requestURI": "/api/v1/namespaces/development/secrets?fieldManager=kubectl-client-side-apply&fieldValidation=Strict",
+    "verb": "create",
+    "user": {
+      "username": "kubernetes-admin",
+      "groups": [
+        "kubeadm:cluster-admins",
+        "system:authenticated"
+      ],
+      "extra": {
+        "authentication.kubernetes.io/credential-id": [
+          "X509SHA256=15bafa56650497ca28ca78879d29e0e63b695d92f2637cf299ab080d430bd930"
+        ]
+      }
+    },
+    "sourceIPs": [
+      "172.21.0.1"
+    ],
+    "userAgent": "kubectl/v1.35.0 (linux/amd64) kubernetes/6645204",
+    "objectRef": {
+      "resource": "secrets",
+      "namespace": "development",
+      "name": "synthetic-integration-fixture",
+      "apiVersion": "v1"
+    },
+    "responseStatus": {
+      "metadata": {},
+      "code": 201
+    },
+    "requestReceivedTimestamp": "2026-12-16T08:25:10.200949Z",
+    "stageTimestamp": "2026-12-16T08:25:10.931376Z",
+    "annotations": {
+      "authorization.k8s.io/decision": "allow",
+      "authorization.k8s.io/reason": "RBAC: allowed by ClusterRoleBinding \"kubeadm:cluster-admins\" of ClusterRole \"cluster-admin\" to Group \"kubeadm:cluster-admins\""
+    }
+  },
+  {
+    "kind": "Event",
+    "apiVersion": "audit.k8s.io/v1",
+    "level": "Metadata",
+    "auditID": "4c2816b8-61c1-4b1f-8933-c0ef6bdc04c5",
+    "stage": "ResponseComplete",
+    "requestURI": "/api/v1/namespaces/production/secrets/synthetic-integration-fixture",
+    "verb": "get",
+    "user": {
+      "username": "kubernetes-admin",
+      "groups": [
+        "kubeadm:cluster-admins",
+        "system:authenticated"
+      ],
+      "extra": {
+        "authentication.kubernetes.io/credential-id": [
+          "X509SHA256=15bafa56650497ca28ca78879d29e0e63b695d92f2637cf299ab080d430bd930"
+        ]
+      }
+    },
+    "sourceIPs": [
+      "172.21.0.1"
+    ],
+    "userAgent": "kubectl/v1.35.0 (linux/amd64) kubernetes/6645204",
+    "objectRef": {
+      "resource": "secrets",
+      "namespace": "production",
+      "name": "synthetic-integration-fixture",
+      "apiVersion": "v1"
+    },
+    "responseStatus": {
+      "metadata": {},
+      "status": "Failure",
+      "message": "secrets \"synthetic-integration-fixture\" not found",
+      "reason": "NotFound",
+      "details": {
+        "name": "synthetic-integration-fixture",
+        "kind": "secrets"
+      },
+      "code": 404
+    },
+    "requestReceivedTimestamp": "2026-12-16T08:27:31.055527Z",
+    "stageTimestamp": "2026-12-16T08:27:31.056715Z",
+    "annotations": {
+      "authorization.k8s.io/decision": "allow",
+      "authorization.k8s.io/reason": "RBAC: allowed by ClusterRoleBinding \"kubeadm:cluster-admins\" of ClusterRole \"cluster-admin\" to Group \"kubeadm:cluster-admins\""
+    }
+  },
+  {
+    "kind": "Event",
+    "apiVersion": "audit.k8s.io/v1",
+    "level": "Metadata",
+    "auditID": "030061c4-1430-4a29-b4e4-59bd4a29add8",
+    "stage": "ResponseComplete",
+    "requestURI": "/api/v1/namespaces/production/secrets?fieldManager=kubectl-client-side-apply&fieldValidation=Strict",
+    "verb": "create",
+    "user": {
+      "username": "kubernetes-admin",
+      "groups": [
+        "kubeadm:cluster-admins",
+        "system:authenticated"
+      ],
+      "extra": {
+        "authentication.kubernetes.io/credential-id": [
+          "X509SHA256=15bafa56650497ca28ca78879d29e0e63b695d92f2637cf299ab080d430bd930"
+        ]
+      }
+    },
+    "sourceIPs": [
+      "172.21.0.1"
+    ],
+    "userAgent": "kubectl/v1.35.0 (linux/amd64) kubernetes/6645204",
+    "objectRef": {
+      "resource": "secrets",
+      "namespace": "production",
+      "name": "synthetic-integration-fixture",
+      "apiVersion": "v1"
+    },
+    "responseStatus": {
+      "metadata": {},
+      "code": 201
+    },
+    "requestReceivedTimestamp": "2026-12-16T08:27:31.058922Z",
+    "stageTimestamp": "2026-12-16T08:27:31.078090Z",
+    "annotations": {
+      "authorization.k8s.io/decision": "allow",
+      "authorization.k8s.io/reason": "RBAC: allowed by ClusterRoleBinding \"kubeadm:cluster-admins\" of ClusterRole \"cluster-admin\" to Group \"kubeadm:cluster-admins\""
+    }
+  },
+  {
+    "kind": "Event",
+    "apiVersion": "audit.k8s.io/v1",
+    "level": "Metadata",
+    "auditID": "66a477c1-f099-4fae-8a47-dac888374d57",
+    "stage": "ResponseComplete",
+    "requestURI": "/api/v1/namespaces/development/secrets/synthetic-integration-fixture",
+    "verb": "get",
+    "user": {
+      "username": "kubernetes-admin",
+      "groups": [
+        "kubeadm:cluster-admins",
+        "system:authenticated"
+      ],
+      "extra": {
+        "authentication.kubernetes.io/credential-id": [
+          "X509SHA256=15bafa56650497ca28ca78879d29e0e63b695d92f2637cf299ab080d430bd930"
+        ]
+      }
+    },
+    "sourceIPs": [
+      "172.21.0.1"
+    ],
+    "userAgent": "kubectl/v1.35.0 (linux/amd64) kubernetes/6645204",
+    "objectRef": {
+      "resource": "secrets",
+      "namespace": "development",
+      "name": "synthetic-integration-fixture",
+      "apiVersion": "v1"
+    },
+    "responseStatus": {
+      "metadata": {},
+      "code": 200
+    },
+    "requestReceivedTimestamp": "2026-12-16T08:27:55.563489Z",
+    "stageTimestamp": "2026-12-16T08:27:55.564903Z",
+    "annotations": {
+      "authorization.k8s.io/decision": "allow",
+      "authorization.k8s.io/reason": "RBAC: allowed by ClusterRoleBinding \"kubeadm:cluster-admins\" of ClusterRole \"cluster-admin\" to Group \"kubeadm:cluster-admins\""
+    }
+  },
+  {
+    "kind": "Event",
+    "apiVersion": "audit.k8s.io/v1",
+    "level": "Metadata",
+    "auditID": "f2406b94-1b92-494e-aa31-ba47969da270",
+    "stage": "ResponseComplete",
+    "requestURI": "/api/v1/namespaces/development/secrets/synthetic-integration-fixture",
+    "verb": "get",
+    "user": {
+      "username": "kubernetes-admin",
+      "groups": [
+        "kubeadm:cluster-admins",
+        "system:authenticated"
+      ],
+      "extra": {
+        "authentication.kubernetes.io/credential-id": [
+          "X509SHA256=15bafa56650497ca28ca78879d29e0e63b695d92f2637cf299ab080d430bd930"
+        ]
+      }
+    },
+    "impersonatedUser": {
+      "username": "system:serviceaccount:development:enterprise-records",
+      "groups": [
+        "system:serviceaccounts",
+        "system:serviceaccounts:development",
+        "system:authenticated"
+      ]
+    },
+    "sourceIPs": [
+      "172.21.0.1"
+    ],
+    "userAgent": "kubectl/v1.35.0 (linux/amd64) kubernetes/6645204",
+    "objectRef": {
+      "resource": "secrets",
+      "namespace": "development",
+      "name": "synthetic-integration-fixture",
+      "apiVersion": "v1"
+    },
+    "responseStatus": {
+      "metadata": {},
+      "status": "Failure",
+      "message": "secrets \"synthetic-integration-fixture\" is forbidden: User \"system:serviceaccount:development:enterprise-records\" cannot get resource \"secrets\" in API group \"\" in the namespace \"development\"",
+      "reason": "Forbidden",
+      "details": {
+        "name": "synthetic-integration-fixture",
+        "kind": "secrets"
+      },
+      "code": 403
+    },
+    "requestReceivedTimestamp": "2026-12-16T08:27:55.711267Z",
+    "stageTimestamp": "2026-12-16T08:27:55.711743Z",
+    "annotations": {
+      "authorization.k8s.io/decision": "forbid",
+      "authorization.k8s.io/reason": ""
+    }
+  },
+  {
+    "kind": "Event",
+    "apiVersion": "audit.k8s.io/v1",
+    "level": "Metadata",
+    "auditID": "d05e70a9-5f6c-458e-8ee8-06e438f38f24",
+    "stage": "ResponseComplete",
+    "requestURI": "/api/v1/namespaces/development/secrets/synthetic-integration-fixture",
+    "verb": "get",
+    "user": {
+      "username": "kubernetes-admin",
+      "groups": [
+        "kubeadm:cluster-admins",
+        "system:authenticated"
+      ],
+      "extra": {
+        "authentication.kubernetes.io/credential-id": [
+          "X509SHA256=15bafa56650497ca28ca78879d29e0e63b695d92f2637cf299ab080d430bd930"
+        ]
+      }
+    },
+    "sourceIPs": [
+      "172.21.0.1"
+    ],
+    "userAgent": "kubectl/v1.35.0 (linux/amd64) kubernetes/6645204",
+    "objectRef": {
+      "resource": "secrets",
+      "namespace": "development",
+      "name": "synthetic-integration-fixture",
+      "apiVersion": "v1"
+    },
+    "responseStatus": {
+      "metadata": {},
+      "code": 200
+    },
+    "requestReceivedTimestamp": "2026-12-16T08:28:32.470141Z",
+    "stageTimestamp": "2026-12-16T08:28:32.471490Z",
+    "annotations": {
+      "authorization.k8s.io/decision": "allow",
+      "authorization.k8s.io/reason": "RBAC: allowed by ClusterRoleBinding \"kubeadm:cluster-admins\" of ClusterRole \"cluster-admin\" to Group \"kubeadm:cluster-admins\""
+    }
+  },
+  {
+    "kind": "Event",
+    "apiVersion": "audit.k8s.io/v1",
+    "level": "Metadata",
+    "auditID": "079ef20e-1ca1-40d4-90bb-7bcce46d8ae3",
+    "stage": "ResponseComplete",
+    "requestURI": "/api/v1/namespaces/development/secrets/synthetic-integration-fixture?fieldManager=kubectl-client-side-apply&fieldValidation=Strict",
+    "verb": "patch",
+    "user": {
+      "username": "kubernetes-admin",
+      "groups": [
+        "kubeadm:cluster-admins",
+        "system:authenticated"
+      ],
+      "extra": {
+        "authentication.kubernetes.io/credential-id": [
+          "X509SHA256=15bafa56650497ca28ca78879d29e0e63b695d92f2637cf299ab080d430bd930"
+        ]
+      }
+    },
+    "sourceIPs": [
+      "172.21.0.1"
+    ],
+    "userAgent": "kubectl/v1.35.0 (linux/amd64) kubernetes/6645204",
+    "objectRef": {
+      "resource": "secrets",
+      "namespace": "development",
+      "name": "synthetic-integration-fixture",
+      "apiVersion": "v1"
+    },
+    "responseStatus": {
+      "metadata": {},
+      "code": 200
+    },
+    "requestReceivedTimestamp": "2026-12-16T08:28:32.536539Z",
+    "stageTimestamp": "2026-12-16T08:28:32.599181Z",
+    "annotations": {
+      "authorization.k8s.io/decision": "allow",
+      "authorization.k8s.io/reason": "RBAC: allowed by ClusterRoleBinding \"kubeadm:cluster-admins\" of ClusterRole \"cluster-admin\" to Group \"kubeadm:cluster-admins\""
+    }
+  },
+  {
+    "kind": "Event",
+    "apiVersion": "audit.k8s.io/v1",
+    "level": "Metadata",
+    "auditID": "ea08cc3f-7d46-41c0-a48c-605f17c3d7e2",
+    "stage": "ResponseComplete",
+    "requestURI": "/api/v1/namespaces/production/secrets/synthetic-integration-fixture",
+    "verb": "get",
+    "user": {
+      "username": "kubernetes-admin",
+      "groups": [
+        "kubeadm:cluster-admins",
+        "system:authenticated"
+      ],
+      "extra": {
+        "authentication.kubernetes.io/credential-id": [
+          "X509SHA256=15bafa56650497ca28ca78879d29e0e63b695d92f2637cf299ab080d430bd930"
+        ]
+      }
+    },
+    "sourceIPs": [
+      "172.21.0.1"
+    ],
+    "userAgent": "kubectl/v1.35.0 (linux/amd64) kubernetes/6645204",
+    "objectRef": {
+      "resource": "secrets",
+      "namespace": "production",
+      "name": "synthetic-integration-fixture",
+      "apiVersion": "v1"
+    },
+    "responseStatus": {
+      "metadata": {},
+      "code": 200
+    },
+    "requestReceivedTimestamp": "2026-12-16T08:28:33.684268Z",
+    "stageTimestamp": "2026-12-16T08:28:33.685547Z",
+    "annotations": {
+      "authorization.k8s.io/decision": "allow",
+      "authorization.k8s.io/reason": "RBAC: allowed by ClusterRoleBinding \"kubeadm:cluster-admins\" of ClusterRole \"cluster-admin\" to Group \"kubeadm:cluster-admins\""
+    }
+  },
+  {
+    "kind": "Event",
+    "apiVersion": "audit.k8s.io/v1",
+    "level": "Metadata",
+    "auditID": "73191ff3-372e-402b-a716-7dc8296d6567",
+    "stage": "ResponseComplete",
+    "requestURI": "/api/v1/namespaces/production/secrets/synthetic-integration-fixture?fieldManager=kubectl-client-side-apply&fieldValidation=Strict",
+    "verb": "patch",
+    "user": {
+      "username": "kubernetes-admin",
+      "groups": [
+        "kubeadm:cluster-admins",
+        "system:authenticated"
+      ],
+      "extra": {
+        "authentication.kubernetes.io/credential-id": [
+          "X509SHA256=15bafa56650497ca28ca78879d29e0e63b695d92f2637cf299ab080d430bd930"
+        ]
+      }
+    },
+    "sourceIPs": [
+      "172.21.0.1"
+    ],
+    "userAgent": "kubectl/v1.35.0 (linux/amd64) kubernetes/6645204",
+    "objectRef": {
+      "resource": "secrets",
+      "namespace": "production",
+      "name": "synthetic-integration-fixture",
+      "apiVersion": "v1"
+    },
+    "responseStatus": {
+      "metadata": {},
+      "code": 200
+    },
+    "requestReceivedTimestamp": "2026-12-16T08:28:33.751630Z",
+    "stageTimestamp": "2026-12-16T08:28:33.753991Z",
+    "annotations": {
+      "authorization.k8s.io/decision": "allow",
+      "authorization.k8s.io/reason": "RBAC: allowed by ClusterRoleBinding \"kubeadm:cluster-admins\" of ClusterRole \"cluster-admin\" to Group \"kubeadm:cluster-admins\""
+    }
+  },
+  {
+    "kind": "Event",
+    "apiVersion": "audit.k8s.io/v1",
+    "level": "Metadata",
+    "auditID": "83284840-d740-41c2-bb23-82981085ef41",
+    "stage": "ResponseComplete",
+    "requestURI": "/api/v1/namespaces/development/secrets/synthetic-integration-fixture",
+    "verb": "get",
+    "user": {
+      "username": "kubernetes-admin",
+      "groups": [
+        "kubeadm:cluster-admins",
+        "system:authenticated"
+      ],
+      "extra": {
+        "authentication.kubernetes.io/credential-id": [
+          "X509SHA256=695a701a7b1d22d0cd91b2d35778f0adeb8be2bb5ad44d3d39a01c5cf2a63f85"
+        ]
+      }
+    },
+    "sourceIPs": [
+      "172.21.0.1"
+    ],
+    "userAgent": "kubectl/v1.35.0 (linux/amd64) kubernetes/6645204",
+    "objectRef": {
+      "resource": "secrets",
+      "namespace": "development",
+      "name": "synthetic-integration-fixture",
+      "apiVersion": "v1"
+    },
+    "responseStatus": {
+      "metadata": {},
+      "status": "Failure",
+      "message": "secrets \"synthetic-integration-fixture\" not found",
+      "reason": "NotFound",
+      "details": {
+        "name": "synthetic-integration-fixture",
+        "kind": "secrets"
+      },
+      "code": 404
+    },
+    "requestReceivedTimestamp": "2026-12-16T08:40:13.343629Z",
+    "stageTimestamp": "2026-12-16T08:40:13.344834Z",
+    "annotations": {
+      "authorization.k8s.io/decision": "allow",
+      "authorization.k8s.io/reason": "RBAC: allowed by ClusterRoleBinding \"kubeadm:cluster-admins\" of ClusterRole \"cluster-admin\" to Group \"kubeadm:cluster-admins\""
+    }
+  },
+  {
+    "kind": "Event",
+    "apiVersion": "audit.k8s.io/v1",
+    "level": "Metadata",
+    "auditID": "797653d7-8bdb-4761-8e45-e2f903684ae9",
+    "stage": "ResponseComplete",
+    "requestURI": "/api/v1/namespaces/development/secrets?fieldManager=kubectl-client-side-apply&fieldValidation=Strict",
+    "verb": "create",
+    "user": {
+      "username": "kubernetes-admin",
+      "groups": [
+        "kubeadm:cluster-admins",
+        "system:authenticated"
+      ],
+      "extra": {
+        "authentication.kubernetes.io/credential-id": [
+          "X509SHA256=695a701a7b1d22d0cd91b2d35778f0adeb8be2bb5ad44d3d39a01c5cf2a63f85"
+        ]
+      }
+    },
+    "sourceIPs": [
+      "172.21.0.1"
+    ],
+    "userAgent": "kubectl/v1.35.0 (linux/amd64) kubernetes/6645204",
+    "objectRef": {
+      "resource": "secrets",
+      "namespace": "development",
+      "name": "synthetic-integration-fixture",
+      "apiVersion": "v1"
+    },
+    "responseStatus": {
+      "metadata": {},
+      "code": 201
+    },
+    "requestReceivedTimestamp": "2026-12-16T08:40:13.347261Z",
+    "stageTimestamp": "2026-12-16T08:40:14.027667Z",
+    "annotations": {
+      "authorization.k8s.io/decision": "allow",
+      "authorization.k8s.io/reason": "RBAC: allowed by ClusterRoleBinding \"kubeadm:cluster-admins\" of ClusterRole \"cluster-admin\" to Group \"kubeadm:cluster-admins\""
+    }
+  },
+  {
+    "kind": "Event",
+    "apiVersion": "audit.k8s.io/v1",
+    "level": "Metadata",
+    "auditID": "7925371a-7286-4760-aed9-5c3f8e301382",
+    "stage": "ResponseComplete",
+    "requestURI": "/api/v1/namespaces/production/secrets/synthetic-integration-fixture",
+    "verb": "get",
+    "user": {
+      "username": "kubernetes-admin",
+      "groups": [
+        "kubeadm:cluster-admins",
+        "system:authenticated"
+      ],
+      "extra": {
+        "authentication.kubernetes.io/credential-id": [
+          "X509SHA256=695a701a7b1d22d0cd91b2d35778f0adeb8be2bb5ad44d3d39a01c5cf2a63f85"
+        ]
+      }
+    },
+    "sourceIPs": [
+      "172.21.0.1"
+    ],
+    "userAgent": "kubectl/v1.35.0 (linux/amd64) kubernetes/6645204",
+    "objectRef": {
+      "resource": "secrets",
+      "namespace": "production",
+      "name": "synthetic-integration-fixture",
+      "apiVersion": "v1"
+    },
+    "responseStatus": {
+      "metadata": {},
+      "status": "Failure",
+      "message": "secrets \"synthetic-integration-fixture\" not found",
+      "reason": "NotFound",
+      "details": {
+        "name": "synthetic-integration-fixture",
+        "kind": "secrets"
+      },
+      "code": 404
+    },
+    "requestReceivedTimestamp": "2026-12-16T08:42:43.144715Z",
+    "stageTimestamp": "2026-12-16T08:42:43.147512Z",
+    "annotations": {
+      "authorization.k8s.io/decision": "allow",
+      "authorization.k8s.io/reason": "RBAC: allowed by ClusterRoleBinding \"kubeadm:cluster-admins\" of ClusterRole \"cluster-admin\" to Group \"kubeadm:cluster-admins\""
+    }
+  },
+  {
+    "kind": "Event",
+    "apiVersion": "audit.k8s.io/v1",
+    "level": "Metadata",
+    "auditID": "5a821c30-a6b0-4d04-98e2-ddf0ebcc4ca6",
+    "stage": "ResponseComplete",
+    "requestURI": "/api/v1/namespaces/production/secrets?fieldManager=kubectl-client-side-apply&fieldValidation=Strict",
+    "verb": "create",
+    "user": {
+      "username": "kubernetes-admin",
+      "groups": [
+        "kubeadm:cluster-admins",
+        "system:authenticated"
+      ],
+      "extra": {
+        "authentication.kubernetes.io/credential-id": [
+          "X509SHA256=695a701a7b1d22d0cd91b2d35778f0adeb8be2bb5ad44d3d39a01c5cf2a63f85"
+        ]
+      }
+    },
+    "sourceIPs": [
+      "172.21.0.1"
+    ],
+    "userAgent": "kubectl/v1.35.0 (linux/amd64) kubernetes/6645204",
+    "objectRef": {
+      "resource": "secrets",
+      "namespace": "production",
+      "name": "synthetic-integration-fixture",
+      "apiVersion": "v1"
+    },
+    "responseStatus": {
+      "metadata": {},
+      "code": 201
+    },
+    "requestReceivedTimestamp": "2026-12-16T08:42:43.151688Z",
+    "stageTimestamp": "2026-12-16T08:42:43.826483Z",
+    "annotations": {
+      "authorization.k8s.io/decision": "allow",
+      "authorization.k8s.io/reason": "RBAC: allowed by ClusterRoleBinding \"kubeadm:cluster-admins\" of ClusterRole \"cluster-admin\" to Group \"kubeadm:cluster-admins\""
+    }
+  },
+  {
+    "kind": "Event",
+    "apiVersion": "audit.k8s.io/v1",
+    "level": "Metadata",
+    "auditID": "cce60b23-99a2-469f-8d04-05ff4caccc8f",
+    "stage": "ResponseComplete",
+    "requestURI": "/api/v1/namespaces/development/secrets/synthetic-integration-fixture",
+    "verb": "get",
+    "user": {
+      "username": "kubernetes-admin",
+      "groups": [
+        "kubeadm:cluster-admins",
+        "system:authenticated"
+      ],
+      "extra": {
+        "authentication.kubernetes.io/credential-id": [
+          "X509SHA256=695a701a7b1d22d0cd91b2d35778f0adeb8be2bb5ad44d3d39a01c5cf2a63f85"
+        ]
+      }
+    },
+    "sourceIPs": [
+      "172.21.0.1"
+    ],
+    "userAgent": "kubectl/v1.35.0 (linux/amd64) kubernetes/6645204",
+    "objectRef": {
+      "resource": "secrets",
+      "namespace": "development",
+      "name": "synthetic-integration-fixture",
+      "apiVersion": "v1"
+    },
+    "responseStatus": {
+      "metadata": {},
+      "code": 200
+    },
+    "requestReceivedTimestamp": "2026-12-16T08:43:39.252360Z",
+    "stageTimestamp": "2026-12-16T08:43:39.542670Z",
+    "annotations": {
+      "authorization.k8s.io/decision": "allow",
+      "authorization.k8s.io/reason": "RBAC: allowed by ClusterRoleBinding \"kubeadm:cluster-admins\" of ClusterRole \"cluster-admin\" to Group \"kubeadm:cluster-admins\""
+    }
+  },
+  {
+    "kind": "Event",
+    "apiVersion": "audit.k8s.io/v1",
+    "level": "Metadata",
+    "auditID": "1276a57c-3b57-4308-a1b9-f35cb574e35b",
+    "stage": "ResponseComplete",
+    "requestURI": "/api/v1/namespaces/development/secrets/synthetic-integration-fixture",
+    "verb": "get",
+    "user": {
+      "username": "kubernetes-admin",
+      "groups": [
+        "kubeadm:cluster-admins",
+        "system:authenticated"
+      ],
+      "extra": {
+        "authentication.kubernetes.io/credential-id": [
+          "X509SHA256=695a701a7b1d22d0cd91b2d35778f0adeb8be2bb5ad44d3d39a01c5cf2a63f85"
+        ]
+      }
+    },
+    "impersonatedUser": {
+      "username": "system:serviceaccount:development:enterprise-records",
+      "groups": [
+        "system:serviceaccounts",
+        "system:serviceaccounts:development",
+        "system:authenticated"
+      ]
+    },
+    "sourceIPs": [
+      "172.21.0.1"
+    ],
+    "userAgent": "kubectl/v1.35.0 (linux/amd64) kubernetes/6645204",
+    "objectRef": {
+      "resource": "secrets",
+      "namespace": "development",
+      "name": "synthetic-integration-fixture",
+      "apiVersion": "v1"
+    },
+    "responseStatus": {
+      "metadata": {},
+      "status": "Failure",
+      "message": "secrets \"synthetic-integration-fixture\" is forbidden: User \"system:serviceaccount:development:enterprise-records\" cannot get resource \"secrets\" in API group \"\" in the namespace \"development\"",
+      "reason": "Forbidden",
+      "details": {
+        "name": "synthetic-integration-fixture",
+        "kind": "secrets"
+      },
+      "code": 403
+    },
+    "requestReceivedTimestamp": "2026-12-16T08:43:39.695014Z",
+    "stageTimestamp": "2026-12-16T08:43:39.695579Z",
+    "annotations": {
+      "authorization.k8s.io/decision": "forbid",
+      "authorization.k8s.io/reason": ""
+    }
+  }
+]

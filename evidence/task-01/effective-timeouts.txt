@@ -1,0 +1,4 @@
+    readOnly: false
+  timeoutForControlPlane: 10m
+apiVersion: kubeadm.k8s.io/v1beta3
+runtimeRequestTimeout: 10m0s

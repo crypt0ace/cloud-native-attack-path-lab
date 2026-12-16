@@ -1,0 +1,93 @@
+apiVersion: v1
+kind: ServiceAccount
+metadata:
+  name: lab-network-policy
+  namespace: kube-system
+---
+apiVersion: rbac.authorization.k8s.io/v1
+kind: ClusterRole
+metadata:
+  name: lab-network-policy
+rules:
+  - apiGroups: [""]
+    resources: [nodes, pods, namespaces, services, endpoints]
+    verbs: [get, list, watch]
+  - apiGroups: [networking.k8s.io]
+    resources: [networkpolicies]
+    verbs: [get, list, watch]
+  - apiGroups: [""]
+    resources: [events]
+    verbs: [create, patch]
+---
+apiVersion: rbac.authorization.k8s.io/v1
+kind: ClusterRoleBinding
+metadata:
+  name: lab-network-policy
+subjects:
+  - kind: ServiceAccount
+    name: lab-network-policy
+    namespace: kube-system
+roleRef:
+  apiGroup: rbac.authorization.k8s.io
+  kind: ClusterRole
+  name: lab-network-policy
+---
+apiVersion: apps/v1
+kind: DaemonSet
+metadata:
+  name: lab-network-policy
+  namespace: kube-system
+  labels:
+    lab.cloud-native/owner: cloud-native-attack-path-lab
+spec:
+  selector:
+    matchLabels:
+      app: lab-network-policy
+  template:
+    metadata:
+      labels:
+        app: lab-network-policy
+    spec:
+      serviceAccountName: lab-network-policy
+      hostNetwork: true
+      dnsPolicy: ClusterFirstWithHostNet
+      tolerations:
+        - operator: Exists
+      containers:
+        - name: policy
+          image: cloudnativelabs/kube-router:v2.12.1@sha256:42e2ba1d1b112c472d7762086967a03c8cb64491ca5fcaa84611d6599d3bd23b
+          args:
+            - --run-router=false
+            - --run-service-proxy=false
+            - --run-firewall=true
+            - --hostname-override=$(NODE_NAME)
+            - --metrics-port=0
+          env:
+            - name: NODE_NAME
+              valueFrom:
+                fieldRef:
+                  fieldPath: spec.nodeName
+          securityContext:
+            privileged: true
+          resources:
+            requests:
+              cpu: 25m
+              memory: 64Mi
+            limits:
+              cpu: 250m
+              memory: 256Mi
+          volumeMounts:
+            - name: modules
+              mountPath: /lib/modules
+              readOnly: true
+            - name: xtables
+              mountPath: /run/xtables.lock
+      volumes:
+        - name: modules
+          hostPath:
+            path: /lib/modules
+            type: Directory
+        - name: xtables
+          hostPath:
+            path: /run/xtables.lock
+            type: FileOrCreate

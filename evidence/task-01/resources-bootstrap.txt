@@ -1,0 +1,4 @@
+CONTAINER ID   NAME                             CPU %     MEM USAGE / LIMIT     MEM %     NET I/O         BLOCK I/O        PIDS
+e3b227a0e29c   cloud-native-lab-control-plane   9.68%     377.8MiB / 18.59GiB   1.98%     11kB / 4.7kB    0B / 305MB       155
+6f3ca45d83e3   cloud-native-lab-worker          0.05%     30.24MiB / 18.59GiB   0.16%     8.32kB / 126B   0B / 139kB       15
+d35fa120a797   cloud-native-lab-registry        0.07%     13.75MiB / 18.59GiB   0.07%     50MB / 118kB    127kB / 50.1MB   12
